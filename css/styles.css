@@ -24,8 +24,6 @@ body {
   min-height: 100vh;
 }
 
-
-
 /*Contenedor principal */
 .contenedor {
   display: flex;
@@ -45,7 +43,6 @@ body {
   background-size: cover;
   height: 100vh;
   background-position: center top;
-
 }
 @media only screen and (min-width: 1000px) {
   header {
@@ -72,14 +69,9 @@ body {
   margin-top: 50px;
 }
 
+/* SOBRE NOSOTROS */
 .sobrenosotros {
   background-color: white;
-}
-
-.btn-enviar {
-  background-color: rgb(229, 255, 0);
-  border: none;
-  border-radius: 0.5rem;
 }
 
 .mvv {
@@ -110,22 +102,27 @@ body {
 .accordion-body {
   background: #fff9d9; /* amarillo muy suave */
   border-top: 1px solid #e0c04d;
-list-style: inside;}
-
+  list-style: inside;
+}
 
 .navbar-transparente {
   backdrop-filter: blur(12px);
-  background: rgba(255,255,255,0.65) !important;
+  background: rgba(255, 255, 255, 0.65) !important;
   padding: 12px 0;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
 /* CONTACTO */
-.contacto{
+.contacto {
   width: 80%;
   margin: 0 auto;
 }
 
+.btn-enviar {
+  background-color: rgb(229, 255, 0);
+  border: none;
+  border-radius: 0.5rem;
+}
 /* GALERIA */
 
 .carousel-item {
@@ -134,21 +131,21 @@ list-style: inside;}
 .carousel-item img {
   width: 100%;
   height: 100%;
-  object-fit:contain; /* o 'contain' */
+  object-fit: contain; /* o 'contain' */
   object-position: center;
 }
 
-.galeria{
+.galeria {
   background-color: white;
-  align-items: center ;
+  align-items: center;
   align-content: center;
 }
 
-.galeria img{
+.galeria img {
   border-radius: 2rem;
 }
 
-.carousel-control-prev-icon{
+.carousel-control-prev-icon {
   color: #f4c842;
   background-color: #000;
   border-radius: 1rem;
@@ -159,12 +156,11 @@ list-style: inside;}
   border-radius: 1rem;
 }
 
-
 /* MATERIAS */
-.materias{
+.materias {
   margin: 2rem;
 }
-.card{
+.card {
   border-radius: 8px;
   border: 1px solid #cccccc;
   display: flex;
@@ -176,29 +172,23 @@ list-style: inside;}
   height: 250px;
   transition: all linear 200ms;
 }
-.card:hover{
+.card:hover {
   transform: scale(1.1);
   transition: all linear 200ms;
   z-index: 1;
-  box-shadow: 1px 1px 10px rgba(0,0,0,.3);
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.3);
   cursor: pointer;
 }
-.card img
-{
+.card img {
   width: 80%;
   height: 80%;
-  object-fit:contain; /* o 'contain' */
+  object-fit: contain; /* o 'contain' */
   object-position: center;
-
 }
 
-.card h1
-{
+.card h1 {
   font-size: large;
-
 }
-
-
 
 /* FUNCION */
 .ficha-tecnica {
