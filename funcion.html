@@ -1,26 +1,83 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
   <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+      Romeo y Julieta | Jelú - Función de Teatro y Danza en San Juan
+    </title>
+    <meta
+      name="description"
+      content="Función Romeo y Julieta en Jelú: teatro y danza (clásico, contemporáneo, árabe y urbano). Sinopsis, ficha técnica, artistas y galería."
+    />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://jeludigital.com.ar/funcion.html" />
+
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Romeo y Julieta | Jelú" />
+    <meta
+      name="twitter:description"
+      content="Función de teatro y danza en Jelú. Sinopsis, ficha técnica, artistas y galería."
+    />
+    <meta
+      name="twitter:image"
+      content="https://jeludigital.com.ar/images/funcion_teatro/ga01.jpeg"
+    />
+
+    <!-- Fonts -->
     <link
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
       rel="stylesheet"
     />
+
+    <!-- CSS -->
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-      crossorigin="anonymous"
-    ></script>
     <link rel="stylesheet" href="scss/styles.css" />
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Romeo y Julieta</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "Romeo y Julieta - Función Jelú",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "startDate": "2025-12-14T21:00:00-03:00",
+        "location": {
+          "@type": "Place",
+          "name": "Complejo Educativo Artístico Jelú",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Meglioli Sur 528",
+            "addressLocality": "Rivadavia",
+            "addressRegion": "San Juan",
+            "addressCountry": "AR"
+          }
+        },
+        "image": ["https://jeludigital.com.ar/images/funcion_teatro/ga01.jpeg"],
+        "description": "Función de Romeo y Julieta con teatro y cuatro estilos de danza: clásico, contemporáneo, árabe y ritmos urbanos.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "Jelú",
+          "url": "https://jeludigital.com.ar/"
+        }
+      }
+    </script>
   </head>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"
+  ></script>
   <body class="d-flex flex-column justify-items-center">
     <header class="header-funcion position-relative">
       <div class="position-absolute w-100 h-100 fondo-opaco">
@@ -28,14 +85,13 @@
           class="navbar navbar-expand-lg bg-body-tertiary fixed-top navbar-transparente w-100"
         >
           <div class="container-fluid">
-            <a class="navbar-brand" href="#">
+            <a class="navbar-brand" href="index.html">
               <img
                 src="images/logo.png"
                 alt="Logo de la Empresa"
                 class="img-fluid"
                 style="height: 40px"
               />
-              <!-- Ajusta la altura con style o una clase CSS -->
             </a>
 
             <button
@@ -53,27 +109,29 @@
               class="d-felx justify-content-end collapse navbar-collapse"
               id="navbarNavDropdown"
             >
-            <ul class="navbar-nav">
-              <li class="nav-item">
-                <a class="nav-link" href="index.html#sobrenosotros">Sobre Jelú</a>
-              </li>
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link" href="index.html#sobrenosotros"
+                    >Sobre Jelú</a
+                  >
+                </li>
 
-              <li class="nav-item">
-                <a class="nav-link" href="index.html#materias">Materias</a>
-              </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="index.html#materias">Materias</a>
+                </li>
 
-              <li class="nav-item">
-                <a class="nav-link" href="index.html#galeria">Galeria</a>
-              </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="index.html#galeria">Galeria</a>
+                </li>
 
-              <li class="nav-item">
-                <a class="nav-link" href="index.html#contacto">Contacto</a>
-              </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="index.html#contacto">Contacto</a>
+                </li>
 
-              <li class="nav-item">
-                <a class="nav-link" href="funcion.html">ROMEO Y JULIETA</a>
-              </li>
-            </ul>
+                <li class="nav-item">
+                  <a class="nav-link" href="funcion.html">ROMEO Y JULIETA</a>
+                </li>
+              </ul>
             </div>
           </div>
         </nav>
@@ -129,7 +187,6 @@
             <strong>Puesta teatal:</strong>Maria Celeste Reta y Guillermina Di
             Lorenzo
           </p>
-          <!-- <p><strong>Iluminación y sonido:</strong> Equipo Técnico</p> -->
         </div>
       </section>
 
@@ -816,8 +873,6 @@
       </div>
       <p>📞 Tel: 264 5838325 · ✉️ colegiojelu@gmail.com</p>
       <p>📍 Meglioli Sur 528 - Rivadavia - San Juan</p>
-
-    
     </footer>
   </body>
 </html>

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Colonia de Verano | Jelú Digital</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="scss/style.css" />
+  </head>
+
+  <body>
+    <header class="header-ppal position-relative">
+      <div class="position-absolute w-100 h-100 fondo-opaco">
+        <nav
+          class="navbar navbar-expand-lg bg-body-tertiary fixed-top navbar-transparente w-100"
+        >
+          <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">
+              <img
+                alt="logo"
+                src="images/logo.png"
+                alt="Logo de la Empresa"
+                class="img-fluid"
+                style="height: 40px"
+              />
+              <!-- Ajusta la altura con style o una clase CSS -->
+            </a>
+
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNavDropdown"
+              aria-controls="navbarNavDropdown"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div
+              class="d-felx justify-content-end collapse navbar-collapse"
+              id="navbarNavDropdown"
+            >
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link" href="../index.html#sobrenosotros">Sobre Jelú</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="../index.html#materias">Materias</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="../index.html#galeria">Galeria</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="../index.html#contacto">Contacto</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="../index.htmlfuncion.html">ROMEO Y JULIETA</a>
+                </li>
+
+
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- HERO -->
+      <section>
+        <div class="hero">
+          <img src="images/pileta.png" alt="Colonia de verano Jelú" />
+          <div class="hero-content">
+            <div class="pills">
+              <span>📅 15 dic → 20 feb</span>
+              <span>⏰ 9 a 12 hs</span>
+              <span>👧🧒 1 a 10 años</span>
+            </div>
+            <h1>¡La colonia más divertida del verano!</h1>
+            <p>
+              Un espacio para disfrutar, aprender y jugar.<br /><b
+                >Cupos limitados</b
+              >
+            </p>
+            <a href="#form" class="hero-btn">Reservar lugar</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACTIVIDADES -->
+      <section>
+        <h2 class="section-title">Actividades</h2>
+        <div class="grid grid-3">
+          <div class="card">🎨 Talleres de arte y música</div>
+          <div class="card">🌱 Manualidades ecológicas</div>
+          <div class="card">🧪 Mini ciencias</div>
+          <div class="card">⚽ Actividades deportivas</div>
+          <div class="card">🎭 Dramatización</div>
+          <div class="card">🍿 Cine y pochoclos</div>
+          <div class="card">💦 Juegos de agua</div>
+          <div class="card">❄️ Ambientes climatizados</div>
+        </div>
+      </section>
+
+      <!-- VALORES -->
+      <section>
+        <h2 class="section-title">Valores</h2>
+        <div class="card">
+          <p>📝 Inscripción: <b>$70.000</b></p>
+          <p>📆 Diciembre: <b>$40.000</b></p>
+          <p>📆 Enero y Febrero: <b>$70.000</b></p>
+          <p><b>⚠️ Cupos limitados</b></p>
+        </div>
+      </section>
+
+      <!-- FORM -->
+      <section id="form">
+        <h2 class="section-title">Preinscripción</h2>
+        <div class="card">
+          <form onsubmit="enviarWhatsApp(event)">
+            <input
+              id="alumno"
+              required
+              placeholder="Nombre y apellido del alumno"
+            />
+            <input
+              id="nacimiento"
+              type="text"
+              placeholder="Fecha de nacimiento (dd/mm/aaaa)"
+              required
+              inputmode="numeric"
+              maxlength="10"
+            />
+
+            <input id="telefono" required placeholder="Teléfono" />
+            <input id="mail" type="email" required placeholder="Email" />
+            <input id="tutor" required placeholder="Nombre de mamá o papá" />
+            <textarea id="origen" placeholder="¿Cómo nos conoció?"></textarea>
+            <button class="form-btn" type="submit">Enviar por WhatsApp</button>
+          </form>
+        </div>
+        <div class="spacer"></div>
+      </section>
+    </div>
+
+    <!-- STICKY MOBILE CTA -->
+    <div class="sticky">
+      <a href="#form">📝 Reservar lugar</a>
+    </div>
+
+    <script>
+      const nacimientoInput = document.getElementById("nacimiento");
+
+      nacimientoInput.addEventListener("input", () => {
+        let v = nacimientoInput.value.replace(/\D/g, "");
+        if (v.length >= 3) v = v.slice(0, 2) + "/" + v.slice(2);
+        if (v.length >= 6) v = v.slice(0, 5) + "/" + v.slice(5, 9);
+        nacimientoInput.value = v;
+      });
+      function enviarWhatsApp(e) {
+        e.preventDefault();
+
+        const fecha = nacimiento.value;
+        const regexFecha = /^\d{2}\/\d{2}\/\d{4}$/;
+
+        if (!regexFecha.test(fecha)) {
+          alert("Por favor ingresá la fecha en formato dd/mm/aaaa");
+          return;
+        }
+
+        const msg = `Hola! Quiero inscribir a mi hijo/a en la colonia Jelú 🌞
+
+👦 Alumno: ${alumno.value}
+🎂 Fecha nacimiento: ${fecha}
+📞 Teléfono: ${telefono.value}
+📧 Email: ${mail.value}
+👩‍👩‍👦 Tutor: ${tutor.value}
+📢 Cómo nos conoció: ${origen.value || "-"}`;
+
+        const WHATSAPP_PHONE = "5492645838325";
+        window.open(
+          `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(msg)}`,
+          "_blank",
+        );
+      }
+    </script>
+  </body>
+</html>
